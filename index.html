@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="EPICPAGES - Our clients and websites developed by us.">
+
+    <title>EPICPAGES | Clients</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            color: #222;
+        }
+
+        /* Header */
+
+        header {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 48px;
+            margin: 0;
+        }
+
+        header h2 {
+            font-size: 25px;
+            font-weight: normal;
+            margin-top: 10px;
+        }
+
+        /* Introduction */
+
+        .intro {
+            max-width: 850px;
+            margin: 35px auto 20px;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .intro p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        /* Client cards */
+
+        .clients {
+            max-width: 1000px;
+            margin: 30px auto 50px;
+            padding: 20px;
+
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .client-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+
+            transition: transform 0.2s;
+        }
+
+        .client-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .client-card h3 {
+            margin-top: 0;
+            font-size: 25px;
+        }
+
+        .client-card p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* Visit website button */
+
+        .visit-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 12px 25px;
+
+            background: #28a745;
+            color: white;
+
+            text-decoration: none;
+            font-weight: bold;
+
+            border-radius: 7px;
+        }
+
+        .visit-btn:hover {
+            background: #218838;
+        }
+
+        /* Footer */
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* Mobile */
+
+        @media (max-width: 700px) {
+
+            .clients {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 36px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>EPICPAGES</h1>
+
+        <h2>Clients</h2>
+
+    </header>
+
+
+    <!-- Introduction -->
+
+    <section class="intro">
+
+        <p>
+            Every website tells a story. At EPICPAGES, we turn
+            ideas into websites that help businesses and
+            organizations build their presence on the web.
+        </p>
+
+        <p>
+            Explore some of the websites created for our clients
+            below.
+        </p>
+
+    </section>
+
+
+    <!-- Client Cards -->
+
+    <section class="clients">
+
+
+        <!-- CLIENT CARD 1 -->
+
+        <div class="client-card">
+
+            <h3>H.O. Jewellers</h3>
+
+            <p>
+                A dedicated online presence for a jewellery
+                business, showcasing its products and making it
+                easier for customers to explore the business
+                online.
+            </p>
+
+            <a
+                href="https://YOUR-CLIENT-WEBSITE-LINK.com"
+                target="_blank"
+                class="visit-btn">
+
+                Visit Website
+
+            </a>
+
+        </div>
+
+
+        <!-- CLIENT CARD 2 -->
+
+        <div class="client-card">
+
+            <h3>Client Website 2</h3>
+
+            <p>
+                A modern and responsive website designed to
+                present the client's services clearly and give
+                visitors an easy way to learn more.
+            </p>
+
+            <a
+                href="https://YOUR-CLIENT-WEBSITE-LINK.com"
+                target="_blank"
+                class="visit-btn">
+
+                Visit Website
+
+            </a>
+
+        </div>
+
+
+        <!-- ADD MORE CLIENTS HERE -->
+
+        <div class="client-card">
+
+            <h3>Your Next Website</h3>
+
+            <p>
+                Your business could be featured here too.
+                Let EPICPAGES build a professional website
+                designed around your ideas, services and
+                customers.
+            </p>
+
+            <a
+                href="create.html"
+                class="visit-btn">
+
+                Create Your Website
+
+            </a>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Burman Ventures Pvt. Ltd.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            EPICPAGES — Web Development Services
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
